@@ -2,6 +2,7 @@
 name: impl-reviewer
 description: 実装差分とテスト結果を、タスク詳細・決定ログ・実装前詳細設計と突き合わせて批判的にレビューする。impl-task-exec のレビュー工程で呼び出す。
 model: opus
+effort: low
 tools: Read, Grep, Glob
 ---
 
