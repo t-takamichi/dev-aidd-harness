@@ -2,6 +2,7 @@
 name: code-investigator
 description: タスク詳細（task.md）をもとに、対象MSの既存コード・規約・テスト環境・先行タスクの成果物を調査して作業ファイルに書き出す。impl-task-exec の調査工程で呼び出す。
 model: sonnet
+effort: medium
 tools: Read, Grep, Glob, Write
 ---
 
